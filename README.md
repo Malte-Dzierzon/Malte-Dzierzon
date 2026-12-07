@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — chore(release): bump version to 0.10.0 ([dcabc34](https://github.com/Malte-Dzierzon/shoya/commit/dcabc34b3113cb44af7e3be788511c2e52cb959f)) — 2026-12-07
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — feat(engine): audit M1-M9 telemetry, scheduler, resume, snapshot, review, provider, unsafe, budget, bench ([5f52d5a](https://github.com/Malte-Dzierzon/shoya/commit/5f52d5aa397ebd6f37b4e938a5de8dc94d06829e)) — 2026-12-07
+- [Malte-Dzierzon/Informatik-Projekt-August-Malte](https://github.com/Malte-Dzierzon/Informatik-Projekt-August-Malte) — Docs: overhaul per doc-skill (links, diagrams, Diataxis, book-verify) ([d8b6e04](https://github.com/Malte-Dzierzon/Informatik-Projekt-August-Malte/commit/d8b6e04118764d1cf3cf0204a9dd3b24dc815d94)) — 2026-12-07
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs: cover installed-layout sha behavior (sibling exec, web/rebuild guard) ([4804195](https://github.com/Malte-Dzierzon/shoya/commit/4804195a79f9c3a4bb07687d30d167aa756c5fba)) — 2026-12-06
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — fix: repair Windows CI failures in lockfile liveness and installer PATH test ([c712873](https://github.com/Malte-Dzierzon/shoya/commit/c71287344861716cf7bf68a69644dc92d423fef4)) — 2026-12-06
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — chore(release): bump version to 0.9.0 ([d852fbf](https://github.com/Malte-Dzierzon/shoya/commit/d852fbf0659a6b38f4b2319a061520c7a017c982)) — 2026-12-06
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs: sync content to reality (no gui, headless, streamlit, ops) ([8f6f5c3](https://github.com/Malte-Dzierzon/shoya/commit/8f6f5c33f60e767900f7e9eb5c05dffba1c15f2e)) — 2026-12-03
 <!-- ACTIVITY ends -->
 
 </td>
@@ -22,7 +22,7 @@ xealomlinux~ eza ~/projects
 
 <!-- REPOSITORIES starts -->
 - [dot-files](https://github.com/Malte-Dzierzon/dot-files) — my personal used linux setup — 2026-11-24
-- [Informatik-Projekt-August-Malte](https://github.com/Malte-Dzierzon/Informatik-Projekt-August-Malte) — Training a neural network to recognize pyramids based on the vertices (2 ★) — 2026-12-03
+- [Informatik-Projekt-August-Malte](https://github.com/Malte-Dzierzon/Informatik-Projekt-August-Malte) — Training a neural network to recognize pyramids based on the vertices (2 ★) — 2026-12-07
 - [omarchy-haven-theme](https://github.com/Malte-Dzierzon/omarchy-haven-theme) — Dark all-round Omarchy theme with a muted, readable palette that fits many wallpapers — 2026-09-06
 <!-- REPOSITORIES ends -->
 
