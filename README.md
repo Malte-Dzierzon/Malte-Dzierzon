@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
-- [Malte-Dzierzon/doc-skill](https://github.com/Malte-Dzierzon/doc-skill) — docs: default README anatomy with AI disclaimer and license last ([63d0d3d](https://github.com/Malte-Dzierzon/doc-skill/commit/63d0d3d46e39bc2ef1a3d9451d1b310e31347221)) — 2026-12-12
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — feat: egress pool, UI screens overhaul, pipeline and launcher updates ([ffafd8b](https://github.com/Malte-Dzierzon/shoya/commit/ffafd8b97a1f2ceae8f5c49ee9dc88f08179e671)) — 2026-12-11
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — chore(release): bump version to 0.10.0 ([dcabc34](https://github.com/Malte-Dzierzon/shoya/commit/dcabc34b3113cb44af7e3be788511c2e52cb959f)) — 2026-12-07
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — feat(engine): audit M1-M9 telemetry, scheduler, resume, snapshot, review, provider, unsafe, budget, bench ([5f52d5a](https://github.com/Malte-Dzierzon/shoya/commit/5f52d5aa397ebd6f37b4e938a5de8dc94d06829e)) — 2026-12-07
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — merge: docs regeneration ce00519 (getting-started, usage, architecture) ([734ed8e](https://github.com/Malte-Dzierzon/shoya/commit/734ed8e8c1b5a9d88cbc0a89e122fb5818d591fa)) — 2026-12-12
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — shoya: release v0.12.0 ([c4a51ba](https://github.com/Malte-Dzierzon/shoya/commit/c4a51bac6160479aa73a2be7e7654d88fb006156)) — 2026-12-12
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — shoya: consolidated codebase v0.11.0 (fresh history, squashed from a8949034746391df0b20a6a350f19aa73c7e9b5b, picker/settings/rotator/docs) ([c16901c](https://github.com/Malte-Dzierzon/shoya/commit/c16901c92dade65a217cfe8b020f1e08c969abe4)) — 2026-12-12
+- [Malte-Dzierzon/doc-skill](https://github.com/Malte-Dzierzon/doc-skill) — docs: MIT license and short harness-based AI disclaimer ([8363c4c](https://github.com/Malte-Dzierzon/doc-skill/commit/8363c4cdbdad901d3b62dd27ffe92fa481b51347)) — 2026-12-12
 <!-- ACTIVITY ends -->
 
 </td>
