@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — merge: docs regeneration ce00519 (getting-started, usage, architecture) ([734ed8e](https://github.com/Malte-Dzierzon/shoya/commit/734ed8e8c1b5a9d88cbc0a89e122fb5818d591fa)) — 2026-12-12
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — shoya: release v0.12.0 ([c4a51ba](https://github.com/Malte-Dzierzon/shoya/commit/c4a51bac6160479aa73a2be7e7654d88fb006156)) — 2026-12-12
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — shoya: consolidated codebase v0.11.0 (fresh history, squashed from a8949034746391df0b20a6a350f19aa73c7e9b5b, picker/settings/rotator/docs) ([c16901c](https://github.com/Malte-Dzierzon/shoya/commit/c16901c92dade65a217cfe8b020f1e08c969abe4)) — 2026-12-12
-- [Malte-Dzierzon/doc-skill](https://github.com/Malte-Dzierzon/doc-skill) — docs: MIT license and short harness-based AI disclaimer ([8363c4c](https://github.com/Malte-Dzierzon/doc-skill/commit/8363c4cdbdad901d3b62dd27ffe92fa481b51347)) — 2026-12-12
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — ui: catalog review-banner strings and detect banners structurally ([75b881f](https://github.com/Malte-Dzierzon/shoya/commit/75b881f0084ee0494d429b0042b10ea7eca3b75d)) — 2026-12-13
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — hooks: version .githooks (install.sh, pre-commit, pre-push) ([705370a](https://github.com/Malte-Dzierzon/shoya/commit/705370a5a5e99da961e294971ed94bd1ef8d5a62)) — 2026-12-13
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — ci: trigger only on release tags and PRs, not every main push ([9183fb2](https://github.com/Malte-Dzierzon/shoya/commit/9183fb214bc22d70b4a48c2156c010ebaad96a34)) — 2026-12-13
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — shoya: branding nacharbeit v0.13.0 (repo/homepage links, about-test, changelog) ([4fa2700](https://github.com/Malte-Dzierzon/shoya/commit/4fa2700ff6c3d4a4d190591a2e296c72924341ba)) — 2026-12-13
 <!-- ACTIVITY ends -->
 
 </td>
