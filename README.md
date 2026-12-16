@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
+- PR #3 opened in [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — 2026-12-16
+- PR #2 opened in [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — 2026-12-16
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs: rustdoc overhaul (warnings 7-\>0) ([e674849](https://github.com/Malte-Dzierzon/shoya/commit/e67484987a5a774549c85f19b6943b2255b1434e)) — 2026-12-16
 - PR #1 opened in [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — 2026-12-15
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — ui: catalog review-banner strings and detect banners structurally ([75b881f](https://github.com/Malte-Dzierzon/shoya/commit/75b881f0084ee0494d429b0042b10ea7eca3b75d)) — 2026-12-13
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — hooks: version .githooks (install.sh, pre-commit, pre-push) ([705370a](https://github.com/Malte-Dzierzon/shoya/commit/705370a5a5e99da961e294971ed94bd1ef8d5a62)) — 2026-12-13
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — ci: trigger only on release tags and PRs, not every main push ([9183fb2](https://github.com/Malte-Dzierzon/shoya/commit/9183fb214bc22d70b4a48c2156c010ebaad96a34)) — 2026-12-13
 <!-- ACTIVITY ends -->
 
 </td>
