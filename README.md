@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — feat(web_ui): apply CSS design system to all pages ([3ffd9cb](https://github.com/Malte-Dzierzon/shoya/commit/3ffd9cb29da519274d9397745cfc13e976358cc8)) — 2026-12-16
 - PR #3 opened in [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — 2026-12-16
 - PR #2 opened in [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — 2026-12-16
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs: rustdoc overhaul (warnings 7-\>0) ([e674849](https://github.com/Malte-Dzierzon/shoya/commit/e67484987a5a774549c85f19b6943b2255b1434e)) — 2026-12-16
-- PR #1 opened in [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — 2026-12-15
 <!-- ACTIVITY ends -->
 
 </td>
