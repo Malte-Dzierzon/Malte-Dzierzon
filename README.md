@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — merge: Malte-Dzierzon/plan-u10 Chunking-Skriptprofile (U10) ([0f80356](https://github.com/Malte-Dzierzon/shoya/commit/0f803561e9f5e577b8c22fa6a2770c7121defcbd)) — 2026-12-17
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — tests: run recovery-language test inside a tokio runtime (U12) ([5e88f1f](https://github.com/Malte-Dzierzon/shoya/commit/5e88f1f9cb6838476c063c3e0249392457ab76ee)) — 2026-12-17
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs(plan): consolidate codebase plan src/ with pipeline target picture (item 62) ([14e959d](https://github.com/Malte-Dzierzon/shoya/commit/14e959d9f7d05e89ffb00d3227091ee785b2584d)) — 2026-12-17
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs(pipeline): add core pipeline documentation ([db8b0c2](https://github.com/Malte-Dzierzon/shoya/commit/db8b0c21242dab48a1ab419a2d2148a9099f3f34)) — 2026-12-16
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — feat(web_ui): apply CSS design system to all pages ([3ffd9cb](https://github.com/Malte-Dzierzon/shoya/commit/3ffd9cb29da519274d9397745cfc13e976358cc8)) — 2026-12-16
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — chore: release 0.14.1 ([5aa6229](https://github.com/Malte-Dzierzon/shoya/commit/5aa6229f28422d42e7d09d4b80c56ddf65b614fa)) — 2026-12-16
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — merge: pipeline simplification R1+R2+R10+R5+R8+R9+R3 (item 61) ([9db7d70](https://github.com/Malte-Dzierzon/shoya/commit/9db7d708b62097ed619a0f7e5c4bcbd557865a82)) — 2026-12-17
 <!-- ACTIVITY ends -->
 
 </td>
