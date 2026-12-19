@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge perf-windows: parallel window extraction (≤3) + background-presync dedupe (Perf W2) ([7282710](https://github.com/Malte-Dzierzon/shoya/commit/72827100a192576500bcabf9c34c9a374d655d75)) — 2026-12-18
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge stall-fix: chapter watchdog external-wait guard over foreground presync (fixes union-phase stall) ([10cbe58](https://github.com/Malte-Dzierzon/shoya/commit/10cbe5818bfcfadd36ee5a537aead1b1b8faa68c)) — 2026-12-18
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge pipeline-bench: EPUB benchmark tool, max 4 chapters, debug-bus metrics (Bench) ([0341b80](https://github.com/Malte-Dzierzon/shoya/commit/0341b8054c081ccbf16fc979f96cec0bf8187fd2)) — 2026-12-18
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge scanner-d: Volume-first-Scan + Presync-Cleanup (Scanner D) ([38a68bc](https://github.com/Malte-Dzierzon/shoya/commit/38a68bc909c2159a1e8ba87500dca49341059129)) — 2026-12-18
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge scanner-b: LLM-Enrichment + Upserts (Scanner B) ([5b1bdc7](https://github.com/Malte-Dzierzon/shoya/commit/5b1bdc77ebcbe897c58a43e1680dec9ab8195ca1)) — 2026-12-18
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge kat3-migration: Thai-Texte zielsprachig aus Registry ([606d524](https://github.com/Malte-Dzierzon/shoya/commit/606d524902e6a3e2c4c2d5e3eb2f69b687d014d1)) — 2026-12-18
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs: PLAN-Freeze-Record + usage judge-Pfad (Q4) ([f102a5e](https://github.com/Malte-Dzierzon/shoya/commit/f102a5edfe81e1967936d9abd2741e81b6abfa02)) — 2026-12-17
 <!-- ACTIVITY ends -->
 
 </td>
