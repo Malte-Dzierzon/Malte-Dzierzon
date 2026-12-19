@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge scanner-e2: scanner gating kill-switch only, window budget, UND Lu harvester (Scanner E2) ([1c3464a](https://github.com/Malte-Dzierzon/shoya/commit/1c3464af005d7bed737a57587c397e9ffcf5780f)) — 2026-12-18
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge scanner-d: Volume-first-Scan + Presync-Cleanup (Scanner D) ([38a68bc](https://github.com/Malte-Dzierzon/shoya/commit/38a68bc909c2159a1e8ba87500dca49341059129)) — 2026-12-18
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge scanner-b: LLM-Enrichment + Upserts (Scanner B) ([5b1bdc7](https://github.com/Malte-Dzierzon/shoya/commit/5b1bdc77ebcbe897c58a43e1680dec9ab8195ca1)) — 2026-12-18
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge kat3-migration: Thai-Texte zielsprachig aus Registry ([606d524](https://github.com/Malte-Dzierzon/shoya/commit/606d524902e6a3e2c4c2d5e3eb2f69b687d014d1)) — 2026-12-18
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — docs: PLAN-Freeze-Record + usage judge-Pfad (Q4) ([f102a5e](https://github.com/Malte-Dzierzon/shoya/commit/f102a5edfe81e1967936d9abd2741e81b6abfa02)) — 2026-12-17
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge plan-q1: Sprachübergreifender Korpus Q1 (18 Fälle) ([1aea248](https://github.com/Malte-Dzierzon/shoya/commit/1aea248b3dda159dbe08c57fc3493e933c136590)) — 2026-12-17
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — merge: Malte-Dzierzon/plan-wiring Restverdrahtung R8/Chunk-Caller/Refine (U9/U10/U4-Follow-ups) ([210baa5](https://github.com/Malte-Dzierzon/shoya/commit/210baa54a49c80e978b1f49330774b6b80f92393)) — 2026-12-17
 <!-- ACTIVITY ends -->
 
 </td>
