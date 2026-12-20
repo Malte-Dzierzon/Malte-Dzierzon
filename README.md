@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge p32 try-lock fix: std deadline mutex, gate bump survives contention ([01fb8e0](https://github.com/Malte-Dzierzon/shoya/commit/01fb8e0182c8ec8a6b352f2001db0c0ecb5db5fb)) — 2026-12-19
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge u3-morphology: MorphologyKind profile field gates DE stem matching by data ([3c1bf7a](https://github.com/Malte-Dzierzon/shoya/commit/3c1bf7a2e36fc27fdcfac0683648b2279857926e)) — 2026-12-19
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge p2-presync: presync total-call budget guardrail + prepass attempted-marker ([5d57016](https://github.com/Malte-Dzierzon/shoya/commit/5d57016d895f30a02a49295f9acaf85b9cebb062)) — 2026-12-19
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge r1: remove G8 single-shot presync (0/5 bus successes; scanner chain is sole presync source) ([3e85c41](https://github.com/Malte-Dzierzon/shoya/commit/3e85c41ee03a1f768c719d423bca355b61d150bb)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge plan2-update: PLAN/GOAL Fortschreibung Item-83-Welle mit Evidence ([a457e01](https://github.com/Malte-Dzierzon/shoya/commit/a457e01fffecb7795b68fd728ec8c703b89ecaf3)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge p32-sched: scheduler semaphore/registry + deadline zero-timeout tests ([021aef8](https://github.com/Malte-Dzierzon/shoya/commit/021aef80098678a88770f811a73ae7c8778b04b2)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge docx-lang: DOCX text runs carry book language via w:lang ([30b53aa](https://github.com/Malte-Dzierzon/shoya/commit/30b53aaac9915cc1f2285d5d465607656cb93481)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge e1-typed-review: typed NeedsReview gate + localize_plain via MorphologyKind ([9011e8b](https://github.com/Malte-Dzierzon/shoya/commit/9011e8b443f1a437ef9d8db0beb95eb4559149d0)) — 2026-12-19
 <!-- ACTIVITY ends -->
 
 </td>
