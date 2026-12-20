@@ -8,9 +8,9 @@ xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge p32 try-lock fix: std deadline mutex, gate bump survives contention ([01fb8e0](https://github.com/Malte-Dzierzon/shoya/commit/01fb8e0182c8ec8a6b352f2001db0c0ecb5db5fb)) — 2026-12-19
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge u5-exportlabels: EPUB export headings from language-profile export labels ([630551b](https://github.com/Malte-Dzierzon/shoya/commit/630551be93343890d117ca692cba6c64048c20ba)) — 2026-12-19
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge x1-timeout: bake request_timeout 180s / loop_stall 240s defaults (bus-proven: deadline-kill rate halved) ([ede5aba](https://github.com/Malte-Dzierzon/shoya/commit/ede5aba062a92a02cf2d602a1addcb8bd1af3add)) — 2026-12-19
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge bounds-closure: cap the last unbounded waits (background acquire, curator/presync joins, stream connect/header, ping tick budgets) ([16f0ca2](https://github.com/Malte-Dzierzon/shoya/commit/16f0ca2a120fc1ac37424e13992462bca6ff0f40)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge u3-morphology: MorphologyKind profile field gates DE stem matching by data ([3c1bf7a](https://github.com/Malte-Dzierzon/shoya/commit/3c1bf7a2e36fc27fdcfac0683648b2279857926e)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge p2-presync: presync total-call budget guardrail + prepass attempted-marker ([5d57016](https://github.com/Malte-Dzierzon/shoya/commit/5d57016d895f30a02a49295f9acaf85b9cebb062)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge r1: remove G8 single-shot presync (0/5 bus successes; scanner chain is sole presync source) ([3e85c41](https://github.com/Malte-Dzierzon/shoya/commit/3e85c41ee03a1f768c719d423bca355b61d150bb)) — 2026-12-19
 <!-- ACTIVITY ends -->
 
 </td>
