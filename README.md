@@ -7,7 +7,7 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge plan2-update: PLAN/GOAL Fortschreibung Item-83-Welle mit Evidence ([a457e01](https://github.com/Malte-Dzierzon/shoya/commit/a457e01fffecb7795b68fd728ec8c703b89ecaf3)) — 2026-12-19
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge webui-tweak3: Scheibe 3 Web-UI-Tweaks (ContextBar schlank, Overview-Grid, Monitor-Stepper/Log-Strom, Lexikon-Save-Bar statisch, QA-Diagnosen neutral) ([4c01a7a](https://github.com/Malte-Dzierzon/shoya/commit/4c01a7afbc3009337d901bd88ed2f25490a448d0)) — 2026-12-19
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge p32-sched: scheduler semaphore/registry + deadline zero-timeout tests ([021aef8](https://github.com/Malte-Dzierzon/shoya/commit/021aef80098678a88770f811a73ae7c8778b04b2)) — 2026-12-19
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge docx-lang: DOCX text runs carry book language via w:lang ([30b53aa](https://github.com/Malte-Dzierzon/shoya/commit/30b53aaac9915cc1f2285d5d465607656cb93481)) — 2026-12-19
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge e1-typed-review: typed NeedsReview gate + localize_plain via MorphologyKind ([9011e8b](https://github.com/Malte-Dzierzon/shoya/commit/9011e8b443f1a437ef9d8db0beb95eb4559149d0)) — 2026-12-19
