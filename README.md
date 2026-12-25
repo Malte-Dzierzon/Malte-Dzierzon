@@ -7,10 +7,10 @@
 xealomlinux~ git log -4
 
 <!-- ACTIVITY starts -->
+- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — chore: release 0.17.0 ([b4d1c48](https://github.com/Malte-Dzierzon/shoya/commit/b4d1c486c202d945a340648f1df5c14c4755f7c4)) — 2026-12-24
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — chore: release 0.16.0 ([1663010](https://github.com/Malte-Dzierzon/shoya/commit/1663010622ed396bf4a6c9375fa5f542de1c76bd)) — 2026-12-20
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge webui-tweak3: Scheibe 3 Web-UI-Tweaks (ContextBar schlank, Overview-Grid, Monitor-Stepper/Log-Strom, Lexikon-Save-Bar statisch, QA-Diagnosen neutral) ([4c01a7a](https://github.com/Malte-Dzierzon/shoya/commit/4c01a7afbc3009337d901bd88ed2f25490a448d0)) — 2026-12-19
 - [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — chore: release 0.15.0 ([e743f1a](https://github.com/Malte-Dzierzon/shoya/commit/e743f1ade4728f073fc93b6eb5aec8ef57987fd5)) — 2026-12-19
-- [Malte-Dzierzon/shoya](https://github.com/Malte-Dzierzon/shoya) — Merge p32-sched: scheduler semaphore/registry + deadline zero-timeout tests ([021aef8](https://github.com/Malte-Dzierzon/shoya/commit/021aef80098678a88770f811a73ae7c8778b04b2)) — 2026-12-19
 <!-- ACTIVITY ends -->
 
 </td>
